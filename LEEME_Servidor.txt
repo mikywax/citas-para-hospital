@@ -1,0 +1,11 @@
+CLINICA LINDAVISTA - Servidor web con base de datos (SQLite)
+
+1) Instala Java JDK 17 o superior (https://adoptium.net).
+2) Windows: doble clic en Iniciar_Servidor.bat.  Mac/Linux: doble clic o ejecuta Iniciar_Servidor.command.
+3) Se abre http://localhost:7070 . Crea tu cuenta, vuelve a iniciar sesion con tu correo y contrasena y agenda.
+
+Sin lanzador:  java -cp sqlite-jdbc.jar ServidorCitas.java lindavista.db
+
+Los datos (cuentas, citas, pagos, bitacora) se guardan en lindavista.db.
+Para empezar de cero, reemplaza lindavista.db por una copia limpia (o recreala con lindavista_sqlite.sql).
+sqlite-jdbc.jar es el controlador de SQLite (licencia Apache 2.0, https://github.com/xerial/sqlite-jdbc).
